@@ -68,11 +68,20 @@ Run the `source` line again whenever you open a new Terminal window.
 
 ## Step 5: Add your key safely
 
-Run this, then paste your key when asked and press Enter. Nothing will appear as you paste; that is normal.
+**Mac:** run this, then paste your key when asked and press Enter. Nothing will appear as you paste; that is normal.
 
     read -s "?Paste your Garmin key: " KEY && echo "GARMIN_API_KEY=$KEY" > .env && unset KEY && chmod 600 .env && echo "Saved"
 
-This saves your key in a private file called `.env` on your own computer. It is never uploaded anywhere.
+**Windows (or if the command above does not work):**
+
+1. In the project folder, make a copy of `.env.example` and name the copy `.env`.
+2. Open `.env` in VS Code or Notepad and paste your key after the equals sign, with no spaces or quote marks:
+
+       GARMIN_API_KEY=your-key-here
+
+3. Save and close the file.
+
+Either way, your key is saved in a private file called `.env` on your own computer. It is never uploaded anywhere.
 
 ---
 
